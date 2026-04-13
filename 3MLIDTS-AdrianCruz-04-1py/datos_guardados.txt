@@ -1,0 +1,28 @@
+Nombre: Adrian Ulises
+Apellidos: Cruz Romo
+Edad: 19
+Telefono: 9614053840
+Estatura: 1.70
+Genero: Masculino
+
+Nombre: Adrian Ulises
+Apellidos: Cruz Romo
+Edad: 19
+Telefono: 9614053840
+Estatura: 1.70
+Genero: Masculino
+
+Nombre: Adrian Ulises 
+Apellidos: Cruz Romo
+Edad: 19
+Telefono: 9614053840
+Estatura: 1.70
+Genero: Masculino
+
+Nombre: Adrian Ulises 
+Apellidos: Cruz Romo
+Edad: 19
+Telefono: 9614053840
+Estatura: 1.70
+Genero: Masculino
+
