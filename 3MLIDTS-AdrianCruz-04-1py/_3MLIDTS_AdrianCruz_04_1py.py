@@ -9,9 +9,9 @@ def insertarRegistro (nombres, apellidos, edad, estatura, telefono, genero):
         conexion = mysql.connector.connect(
             host="127.0.0.1",
             port ="3306",
-            user="root", # Camabiar con tu usuario de MySQL si se personaliza
-            password="1234", # Reemplaza con tu contrasena de MySQL si se personaliza
-            database="Programacion_Avanzada" # Reemplaza con el nombre de tu base de datos
+            user="root", 
+            password="1234", 
+            database="Programacion_Avanzada" 
         )
         cursor = conexion.cursor()
         # Crear el query SQL para insertar el registro
